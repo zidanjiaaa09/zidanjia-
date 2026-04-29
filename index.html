@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pilihan Hidup</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #87CEEB, #E0F7FF);
+      text-align: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 100px;
+      color: #0b3c5d;
+    }
+
+    .container {
+      position: relative;
+      height: 100%;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    #yesBtn {
+      background-color: #4CAF50;
+      color: white;
+      margin-right: 20px;
+    }
+
+    #noBtn {
+      background-color: #f44336;
+      color: white;
+      position: absolute;
+    }
+
+    #message {
+      margin-top: 30px;
+      font-size: 20px;
+      color: #0b3c5d;
+      display: none;
+    }
+
+    .stickers {
+      font-size: 40px;
+      position: absolute;
+      width: 100%;
+      top: 10px;
+    }
+
+    .bottom-stickers {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      font-size: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="stickers">☁️✨😇✨☁️</div>
+
+    <h1>Maukah engkau masuk neraka?</h1>
+
+    <button id="yesBtn">Ya</button>
+    <button id="noBtn">Tidak</button>
+
+    <div id="message">
+      😇 MasyaAllah! Pilihan yang baik. Semoga selalu dalam kebaikan dan dijauhkan dari hal buruk. ✨
+    </div>
+
+    <div class="bottom-stickers">🔥☁️✨☁️🔥</div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const message = document.getElementById("message");
+
+    // Posisi awal tombol "Tidak"
+    noBtn.style.top = "60%";
+    noBtn.style.left = "55%";
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 100);
+
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    yesBtn.addEventListener("click", () => {
+      message.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
